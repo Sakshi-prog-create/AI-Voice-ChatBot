@@ -253,7 +253,3 @@ if st.session_state.answer:
 
 st.divider()
 
-st.markdown(
-    "<center>Powered by Groq AI | Voice Assistant</center>",
-    unsafe_allow_html=True
-)
